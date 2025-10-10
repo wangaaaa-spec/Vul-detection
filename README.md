@@ -7,7 +7,7 @@ This module includes the dataset used during our model's runtime. If you require
 In this module, we present partial runtime results from both the Devign and code_vulnerability_java datasets. To maintain appropriate length for the paper, we have retained only the discussion of the Reveal dataset in the manuscript.
 - 技术总监（张三）
   - code_vulnerability_java
-    - RQ-1            #储存论文的4.Experiment
+    - RQ-1            #储存论文的4.Experiment中的RQ-1部分的结果
     - RQ-2
     - RQ-3
     - RQ-4
@@ -15,3 +15,4 @@ In this module, we present partial runtime results from both the Devign and code
     - RQ-3
   - Reveal
     - RQ-3
+在Results部分，我们为所使用的三个数据集分别创建三个独立的子文件夹，如上面的架构所示，每个子文件夹包括的结构相同，保存论文的4.Experiment中RQ-1--RQ-2的结果，以图片的形式呈现，与论文中的顺序保持一致。
