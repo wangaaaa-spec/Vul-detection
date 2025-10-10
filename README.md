@@ -1,11 +1,12 @@
 # Vul-detection
 ## Code module  
 This module includes source code feature extraction (source_code_feature_extraction), executable feature extraction (executable_feature_extraction), feature fusion, and model training (Fusion&Training). Please replace the data saving paths in Training.py with your actual paths.
+# 👇 核心命令（替换引号中的路径为你的数据集地址）
+python Training.py "C:/datasets/my_data"
 ## Datasets module  
-This module includes the dataset used during our model's runtime. If you require data in additional formats, please contact us.
+This module includes the dataset used during our model's runtime. 使用时请保存到本地，If you require data in additional formats, please contact us.
 ## Results
-In this module, we present partial runtime results from both the Devign and code_vulnerability_java datasets. To maintain appropriate length for the paper, we have retained only the discussion of the Reveal dataset in the manuscript.
-- 技术总监（张三）
+In this module, we present partial runtime results from both the Devign and code_vulnerability_java datasets. To maintain appropriate length for the paper, we have retained only the discussion of the Reveal dataset in the manuscript.结果部分的结构如下所示。
   - code_vulnerability_java
     - RQ-1            #储存论文的4.Experiment中的RQ-1部分的结果
     - RQ-2
@@ -15,4 +16,4 @@ In this module, we present partial runtime results from both the Devign and code
     - RQ-3
   - Reveal
     - RQ-3
-在Results部分，我们为所使用的三个数据集分别创建三个独立的子文件夹，如上面的架构所示，每个子文件夹包括的结构相同，保存论文的4.Experiment中RQ-1--RQ-2的结果，以图片的形式呈现，与论文中的顺序保持一致。
+在Results部分，我们为所使用的三个数据集分别创建三个独立的子文件夹，如上面的架构所示，每个子文件夹包括的结构相同，保存论文的4.Experiment中RQ-1--RQ-2的结果，以图片的形式呈现，与论文中的顺序保持一致，便于查看。
